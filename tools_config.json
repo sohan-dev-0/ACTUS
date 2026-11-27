@@ -1,0 +1,269 @@
+[
+  {
+    "id": 1,
+    "name": "docker_restart_container",
+    "script_path": "scripts/docker_control.py",
+    "title": "Docker Container Controller",
+    "description": "Restart or manage Docker container lifecycle by container name.",
+    "parameters": {
+      "container_name": "string",
+      "action": "string"
+    },
+    "required": [
+      "container_name"
+    ],
+    "keywords": [
+      "রিস্টার্ট",
+      "billing-service",
+      "ডকার",
+      "stop",
+      "docker",
+      "সার্ভিস",
+      "auth-service",
+      "container",
+      "restart",
+      "service",
+      "কন্টেইনার",
+      "billing",
+      "daemon"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "k8s_scale_deployment",
+    "script_path": "scripts/k8s_scaler.py",
+    "title": "Kubernetes Pod Scaler",
+    "description": "Scale Kubernetes deployment pods to desired replica count.",
+    "parameters": {
+      "deployment": "string",
+      "replicas": "number"
+    },
+    "required": [
+      "deployment",
+      "replicas"
+    ],
+    "keywords": [
+      "pod",
+      "scale",
+      "কুবারনেটিস",
+      "replica",
+      "deployment",
+      "পড",
+      "kubernetes",
+      "k8s",
+      "রেপ্লিকা",
+      "স্কেল",
+      "pods"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "db_create_snapshot",
+    "script_path": "scripts/db_backup.py",
+    "title": "Database Snapshot Backup",
+    "description": "Create a live point-in-time snapshot backup of a database.",
+    "parameters": {
+      "cluster_id": "string",
+      "database": "string",
+      "retention_days": "integer"
+    },
+    "required": [],
+    "keywords": [
+      "ব্যাকআপ",
+      "স্ন্যাপশট",
+      "db",
+      "backup",
+      "postgres",
+      "sql",
+      "cluster",
+      "snapshot",
+      "mysql",
+      "ডাটাবেস",
+      "database"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "agri_start_irrigation",
+    "script_path": "scripts/irrigation_pump.py",
+    "title": "Drip Irrigation Pump",
+    "description": "Start agricultural drip irrigation pump for a specific duration in minutes.",
+    "parameters": {
+      "zone_id": "string",
+      "duration_minutes": "number"
+    },
+    "required": [
+      "zone_id",
+      "duration_minutes"
+    ],
+    "keywords": [
+      "drip",
+      "sech",
+      "সেচ",
+      "পানি",
+      "water",
+      "pump",
+      "irrigation",
+      "ড্রিপ",
+      "পাম্প",
+      "মিনিট",
+      "motor",
+      "pani"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "drone_spray_crop",
+    "script_path": "scripts/crop_drone.py",
+    "title": "Crop Pesticide Spray Drone",
+    "description": "Dispatch autonomous agricultural drone to spray pesticide over a target plot.",
+    "parameters": {
+      "plot_id": "string",
+      "chemical": "string"
+    },
+    "required": [
+      "plot_id"
+    ],
+    "keywords": [
+      "dron",
+      "প্লট",
+      "fly",
+      "spray",
+      "drone",
+      "কীটনাশক",
+      "স্প্রে",
+      "crop",
+      "ক্ষেত",
+      "pesticide",
+      "kitnashok",
+      "ড্রোন",
+      "ফসল"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "firewall_block_ip",
+    "script_path": "scripts/firewall_blocker.py",
+    "title": "Firewall IP Blocker",
+    "description": "Block suspicious or attacking IP address on network firewall.",
+    "parameters": {
+      "ip_address": "string",
+      "duration_hours": "number"
+    },
+    "required": [
+      "ip_address"
+    ],
+    "keywords": [
+      "malicious",
+      "address",
+      "ফায়ারওয়াল",
+      "block",
+      "ddos",
+      "ব্লক",
+      "attack",
+      "ip",
+      "drop",
+      "ব্যান",
+      "আইপি",
+      "firewall"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "desktop_lock_screen",
+    "script_path": "scripts/lock_screen.py",
+    "title": "Workstation Screen Lock",
+    "description": "Lock the computer screen immediately for workstation security.",
+    "parameters": {
+      "lock": "boolean"
+    },
+    "required": [],
+    "keywords": [
+      "computer",
+      "লক",
+      "screen",
+      "স্ক্রিন",
+      "workstation",
+      "কম্পিউটার",
+      "lock",
+      "display",
+      "pc"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "ecommerce_track_parcel",
+    "script_path": "scripts/ecom_order_tracker.py",
+    "title": "E-Commerce Parcel Tracker",
+    "description": "Track shipping and courier delivery status using tracking number or order ID.",
+    "parameters": {
+      "tracking_number": "string",
+      "order_id": "string"
+    },
+    "required": [],
+    "keywords": [
+      "track",
+      "delivery",
+      "customer",
+      "status",
+      "order",
+      "courier",
+      "ট্র্যাকিং",
+      "অর্ডার",
+      "পার্সেল",
+      "কুরিয়ার",
+      "tracking",
+      "parcel"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "generator_start_backup",
+    "script_path": "scripts/generator_backup.py",
+    "title": "Backup Generator Starter",
+    "description": "Start backup power generator unit for a specified duration in minutes.",
+    "parameters": {
+      "duration_minutes": "number",
+      "unit_id": "string"
+    },
+    "required": [],
+    "keywords": [
+      "জেনারেটর",
+      "লোডশেডিং",
+      "কারেন্ট",
+      "ব্যাকআপ",
+      "backup",
+      "electricity",
+      "current",
+      "generator",
+      "বিদ্যুৎ",
+      "power"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "payment_process_refund",
+    "script_path": "scripts/payment_gateway.py",
+    "title": "Fintech Customer Refund Gateway",
+    "description": "Process a customer refund via bKash, Nagad or Card.",
+    "parameters": {
+      "order_id": "string",
+      "amount_bdt": "number",
+      "gateway": "string"
+    },
+    "required": [
+      "order_id"
+    ],
+    "keywords": [
+      "payment",
+      "টাকা",
+      "ফেরত",
+      "nagad",
+      "রিফান্ড",
+      "refund",
+      "bkash",
+      "money",
+      "অর্ডার"
+    ]
+  }
+]
