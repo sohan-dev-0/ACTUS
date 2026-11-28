@@ -187,7 +187,7 @@ def interactive_mode(brain: OfflineBrain, tools: List[Dict[str, Any]]) -> None:
             print("Session ended.")
             break
 
-        candidates = select_candidate_tools(query, tools, top_k=3)
+        candidates = select_candidate_tools(query, tools, top_k=4)
         schema = [
             {"name": s["name"], "description": s["description"], "parameters": s["parameters"], "required": s.get("required", [])}
             for s in candidates
