@@ -201,6 +201,25 @@ BENCHMARK AND LATENCY SPECIFICATIONS
    Memory Footprint: Approximately 420 MB RAM during inference.
 
 
+PIPELINE CAPABILITIES AND ROADMAP
+--------------------------------------------------------------------------------
+Current Release (v1.0):
+ACTUS currently natively supports single-action commands and 2-step sequential
+execution pipelines (e.g., take database snapshot, then restart container; or spray
+crop via drone, then start irrigation pump). In 2-step mode, ACTUS decomposes the
+intent, extracts discrete parameters for each action, and triggers the corresponding
+scripts sequentially.
+
+Future Update (v2.0 Roadmap):
+The upcoming release will expand the curriculum to support deep arbitrary N-step
+task decomposition (3 to 10+ sequential scripts). Future updates will automatically:
+1. Calculate the total number of scripts required to complete a complex user goal.
+2. Dynamically resolve step dependencies and execution ordering (which script must
+   run before or after which).
+3. Pipe outputs and environment state between chained script steps.
+4. Present a full step-by-step execution roadmap to the user before dispatching.
+
+
 LICENSE AND CREDITS
 --------------------------------------------------------------------------------
 Built and open-sourced under the MIT License.
