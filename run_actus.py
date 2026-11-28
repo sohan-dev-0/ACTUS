@@ -215,21 +215,20 @@ def interactive_mode(brain: OfflineBrain, tools: List[Dict[str, Any]]) -> None:
             print(f"{RED}🚫 Unsupported Command:{RESET} {ask_user or 'No matching automation tool available for this request.'}")
         elif status == "needs_clarification":
             print(f"{YELLOW}💬 Clarification Needed:{RESET} {ask_user}")
-        else:
+        elif steps and len(steps) > 1:
+            print(f"\n{BOLD}⛓️ Multi-Step Execution Pipeline ({len(steps)} Steps Detected):{RESET}")
+            for s in steps:
+                step_num = s.get("step", 1)
+                s_tool = s.get("tool")
+                s_args = s.get("arguments", {})
+                print(f"\n{BOLD}{CYAN}▶ Step {step_num}:{RESET} {GREEN}{s_tool}{RESET}")
+                print(f"   {BLUE}📦 Extracted Arguments:{RESET} {json.dumps(s_args, ensure_ascii=False)}")
+                execute_script(s_tool, s_args, tools)
+        elif selected:
             print(f"{GREEN}🎯 Selected Tool:{RESET} {BOLD}{selected}{RESET}")
             print(f"{BLUE}📦 Extracted Arguments:{RESET} {json.dumps(args, ensure_ascii=False)}")
-
-            if steps and len(steps) > 1:
-                print(f"\n{BOLD}⛓️ Executing Multi-Step Pipeline ({len(steps)} Steps):{RESET}")
-                for s in steps:
-                    step_num = s.get("step", 1)
-                    s_tool = s.get("tool")
-                    s_args = s.get("arguments", {})
-                    print(f" ▶ Step {step_num}: {s_tool}")
-                    execute_script(s_tool, s_args, tools)
-            elif selected:
-                print(f"\n{BOLD}🚀 Executing Action:{RESET}")
-                execute_script(selected, args, tools)
+            print(f"\n{BOLD}🚀 Executing Action:{RESET}")
+            execute_script(selected, args, tools)
 
         print("-" * 70 + "\n")
 
